@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+.about-section {
+  width: 100%;
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.about-image img {
+  width: 450px;
+  max-width: 100%;
+}
+.about-content {
+  flex: 1;
+  min-width: 300px;
+}
+.about-content h2 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 8px;
+}
+.about-content h3 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 15px;
+}
+.about-content p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+  max-width: 450px;
+}
+.mission-list {
+  list-style: none;
+  margin-bottom: 25px;
+}
+.mission-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 10px;
+}
+.mission-list li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #00a2ff;
+  font-weight: bold;
+}
+.learn-btn {
+  background-color: #00a2ff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+.learn-btn:hover {
+  background-color: #0078d4;
+}

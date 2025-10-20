@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.section-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  background-color: #f9fafc;
+  min-height: 100vh;
+}
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.woman-img {
+  width: 300px;
+  height: auto;
+}
+.right {
+  flex: 1.2;
+  padding-left: 40px;
+}
+.right h1 {
+  font-size: 2.5rem;
+  color: #1f2937;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+.right p {
+  color: #4b5563;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+.testimonial-card {
+  background-color: #fff;
+  border-left: 6px solid #3b82f6;
+  padding: 20px 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  max-width: 500px;
+}
+.user-img {
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+}
